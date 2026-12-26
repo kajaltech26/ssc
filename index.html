@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maharashtra SSC Class 10 Test App</title>
+  <link rel="stylesheet" href="style.css" />
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#1d4ed8" />
+</head>
+<body>
+  <header>
+    <h1>Maharashtra SSC (Class 10) Test Hub</h1>
+    <p>Full Question Papers with Answers & Interactive MCQ Mock Test</p>
+  </header>
+
+  <main class="container">
+    <!-- Subject Selection -->
+    <section class="controls">
+      <label for="subjectSelect"><strong>Choose Subject:</strong></label>
+      <select id="subjectSelect">
+        <option value="algebra">Maths I (Algebra)</option>
+        <option value="science1">Science & Tech I</option>
+        <option value="history">History & Political Science</option>
+      </select>
+
+      <div class="mode-buttons">
+        <button id="paperModeBtn" class="active">Full Paper & Answers</button>
+        <button id="mcqModeBtn">MCQ Mock Test</button>
+      </div>
+    </section>
+
+    <!-- Full Paper Section -->
+    <section id="paperSection" class="card">
+      <div class="section-header">
+        <h2 id="paperTitle">Question Paper</h2>
+        <button id="toggleAllAnswersBtn" class="secondary-btn">Show All Answers</button>
+      </div>
+      <div id="paperContainer"></div>
+    </section>
+
+    <!-- MCQ Quiz Section -->
+    <section id="mcqSection" class="card hidden">
+      <div class="section-header">
+        <h2 id="mcqTitle">MCQ Practice Test</h2>
+        <div id="scoreBadge" class="badge">Score: 0 / 0</div>
+      </div>
+      <div id="mcqContainer"></div>
+      <button id="submitMcqBtn" class="primary-btn">Check Score</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }
+</script>
+</body>
+</html>

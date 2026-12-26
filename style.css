@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+header {
+  background: #1d4ed8;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+}
+
+select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.mode-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.mode-buttons button {
+  background: #e2e8f0;
+  color: #1f2937;
+}
+
+.mode-buttons button.active {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.primary-btn {
+  background: #16a34a;
+  color: #fff;
+  margin-top: 12px;
+  padding: 10px 18px;
+}
+
+.secondary-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.question-box {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.answer-box {
+  margin-top: 10px;
+  padding: 10px;
+  background: #ecfdf5;
+  border-left: 4px solid #16a34a;
+  border-radius: 4px;
+  color: #065f46;
+}
+
+.option-label {
+  display: block;
+  padding: 6px 8px;
+  margin-top: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #f8fafc;
+}
+
+.option-label:hover {
+  background: #e0e7ff;
+}
+
+.badge {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
